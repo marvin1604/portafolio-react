@@ -81,10 +81,10 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           name: "Voce AI",
           eyebrow: "Customer Feedback Intelligence Platform",
           description:
-            "Dashboard per esplorare recensioni, argomenti ricorrenti, segnali di sentiment e flussi di lavoro orientati agli insight.",
+            "Dashboard interattiva per esplorare recensioni, sentiment e argomenti ricorrenti. Include una prova con Gemini che analizza una recensione scritta dall’utente e suggerisce possibili azioni e risposte.",
           status:
-            "MVP frontend con dati demo. Backend, autenticazione e integrazioni AI live fanno parte della roadmap.",
-          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma"],
+            "I dati della dashboard sono dimostrativi. L’analisi di una recensione personalizzata utilizza Gemini in tempo reale.",
+          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Gemini API"],
           demoUrl: "https://voce-ai-one.vercel.app/",
           repositoryUrl: "https://github.com/marvin1604/voce-ai",
           image: "/images/voce-ai-overview.png",
@@ -242,10 +242,10 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           name: "Voce AI",
           eyebrow: "Customer Feedback Intelligence Platform",
           description:
-            "Customer feedback intelligence dashboard for exploring reviews, recurring topics, sentiment signals and actionable insight workflows.",
+            "Interactive dashboard for exploring reviews, sentiment and recurring topics. It includes a Gemini demo that analyzes a user-written review and suggests possible actions and responses.",
           status:
-            "Frontend MVP with demo data. Backend, authentication and live AI integrations are part of the roadmap.",
-          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma"],
+            "The dashboard uses demo data. Analysis of a custom review uses Gemini in real time.",
+          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Gemini API"],
           demoUrl: "https://voce-ai-one.vercel.app/",
           repositoryUrl: "https://github.com/marvin1604/voce-ai",
           image: "/images/voce-ai-overview.png",
